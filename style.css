@@ -1,0 +1,133 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 120px;
+    
+
+}
+.box{
+    width: 300px;
+    height: 420px;
+
+    position: relative;
+    overflow: hidden;
+    background-color: aliceblue;
+    border-radius: 25px;
+    align-content: center;
+    
+    
+}
+body{
+    background-color: rgb(0, 0, 0);
+}   
+
+.txt1{
+    position: absolute;
+    left: 135px;
+    
+    bottom: 230px;
+    z-index: 1;
+    color: white;
+    font-size: 4.5rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.txt2{
+    position: absolute;
+    top: 195px;
+    left: 13px;
+    right: 13px;
+    text-align: center;
+    font-family: sans-serif;
+
+}
+.btn{
+    
+    position: absolute;
+    top: 360px;
+    left: 90px;
+    width: 100px;
+    height: 30px;
+    border-radius: 30px;
+    background-color: yellow;
+    color: white;
+    border: 2px solid aliceblue;
+    width: 120px;
+    height: 45px;
+    font-family: sans-serif;
+}
+.circle{
+    width: 300px;
+    height: 400px;
+    background-color: orange;
+    
+    border-bottom-right-radius: 140% 300px;
+    border-bottom-left-radius: 140% 300px;
+    position: absolute;
+    bottom: 250px;
+    
+   
+
+    
+}
+
+.circle1{
+    width: 300px;
+    height: 400px;
+    background-color: blueviolet;
+    
+    border-bottom-right-radius: 140% 300px;
+    border-bottom-left-radius: 140% 300px;
+    position: absolute;
+    bottom: 250px;
+    
+   
+
+    
+}
+.btn1{
+    
+    position: absolute;
+    top: 360px;
+    left: 90px;
+    width: 100px;
+    height: 30px;
+    border-radius: 30px;
+    background-color: blue;
+    color: white;
+    border: 2px solid aliceblue;
+    width: 120px;
+    height: 45px;
+    font-family: sans-serif;
+}
+
+.circle2{
+    width: 300px;
+    height: 400px;
+    background-color: red;
+    
+    border-bottom-right-radius: 140% 300px;
+    border-bottom-left-radius: 140% 300px;
+    position: absolute;
+    bottom: 250px;
+    
+   
+
+    
+}
+.btn2{
+    
+    position: absolute;
+    top: 360px;
+    left: 90px;
+    width: 100px;
+    height: 30px;
+    border-radius: 30px;
+    background-color: black;
+    color: white;
+    border: 2px solid aliceblue;
+    width: 120px;
+    height: 45px;
+    font-family: sans-serif;
+}
